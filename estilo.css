@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background-color: #003366;
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.card {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+  color: #003366;
+}
+
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.resumo p {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.formularios {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1rem;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+legend {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #003366;
+}
+
+form label {
+  display: block;
+  margin: 0.6rem 0 0.2rem;
+}
+
+input,
+select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+}
+
+form input,
+form select {
+  width: 100%;
+}
+
+button {
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #003366;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0055a5;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+form button {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+button.excluir {
+  background-color: #b00020;
+}
+
+button.secundario {
+  background-color: #666666;
+}
+
+.tabela {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid #dddddd;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.pago,
+.positivo {
+  color: #1b7f3b;
+}
+
+.vencido,
+.negativo {
+  color: #b00020;
+}
+
+.pendente {
+  color: #9a6200;
+}
+
+#aviso {
+  padding: 0.8rem;
+  border-radius: 4px;
+  background-color: #ffe0b2;
+}
+
+/* Responsividade */
+@media screen and (max-width: 800px) {
+  .resumo {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .formularios {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .resumo {
+    grid-template-columns: 1fr;
+  }
+}
